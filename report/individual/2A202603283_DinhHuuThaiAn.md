@@ -15,7 +15,8 @@
 | Gốc | 55 | 5 | 7 | 25.0 |
 | `best_config.json` | 10  | 9  | 6 | 15.0 |
 
-- Tham số đã đổi trong `best_config.json`: `score_thr` từ 0.1 thành 0.5, `min_points` từ 0 thành 10.- Kết quả leave-one-out (dán các dòng `scripts/pp_sweep.py` in ra):
+- Tham số đã đổi trong `best_config.json`: `score_thr` từ 0.1 thành 0.5, `min_points` từ 0 thành 10.
+- Kết quả leave-one-out (dán các dòng `scripts/pp_sweep.py` in ra):
 
 ```
 Leave-one-out (chọn trên các frame còn lại, chấm trên frame bỏ ra):
@@ -48,7 +49,7 @@ Số đo từ `scripts/pp_prelabel.py --frames d14_2A202603283/frames_B.txt --co
 | 40  | 20  | 4  | 34.0 |
 
 - Tổng 12 frame: 138 box nhãn tham chiếu (trong phạm vi script tính), 158 box dự đoán, 118 box khớp. Tính theo thao tác, thêm box chiếm nhiều chi phí nhất (20.0/34.0), sau đó là xóa (12.0) và sửa (2.0). Frame tốn công nhất là s03f08 (4.8), tiếp theo là s05f44 (4.5).
-- Loại box tốn công sửa nhất ở tập B: cycle và pedestrian, vì những box này đa phần sau bụi cây hoặc cây nên rất khó xác định đúng widht và height của box.
+- Loại box tốn công sửa nhất ở tập B: cycle và pedestrian, vì những box này đa phần sau bụi cây hoặc cây nên rất khó xác định đúng width và height của box.
 
 ## 5. Giới hạn
 
